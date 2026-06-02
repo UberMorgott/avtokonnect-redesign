@@ -1,0 +1,4 @@
+.playwright-mcp/
+research/*.jpeg
+research/*.png
+research/*.log
