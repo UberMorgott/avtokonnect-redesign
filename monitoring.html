@@ -9,6 +9,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<style>
+/* explicit font pairing (display + body + mono) */
+body,p,.lead,.feat p,.ind p{font-family:'Manrope',sans-serif}
+h1,h2,h3,h4,.h-sec{font-family:'Geologica',sans-serif}
+.mono,.coords,.code,.tele .l,.eyebrow,.tag{font-family:'JetBrains Mono',monospace}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -59,7 +65,7 @@
 </div>
 
 <!-- PAGE HEAD -->
-<section class="page-head"><div class="wrap"><div class="crumbs rv"><a href="index.html">Главная</a> / Мониторинг и ПО</div><h1 class="rv">Диспетчерское ПО АвтоГРАФ</h1><p class="lead rv">Контроль всего автопарка в реальном времени: онлайн-карта, геозоны, расход топлива, маршруты, режим труда и отдыха — в одном диспетчерском окне. Desktop, мобильное приложение и облако.</p></div></section>
+<section class="page-head"><div class="wrap"><div class="crumbs rv"><a href="index.html">Главная</a> / Мониторинг и ПО</div><h1 class="rv">Диспетчерское ПО АвтоГРАФ</h1><p class="lead rv">Контроль всего автопарка в реальном времени: онлайн-карта, геозоны, расход топлива, маршруты, режим труда и отдыха в одном диспетчерском окне. Desktop, мобильное приложение и облако.</p></div></section>
 
 <!-- LIVE DASHBOARD -->
 <section class="sec">
@@ -67,7 +73,7 @@
     <div class="sec-head rv">
       <span class="eyebrow">Живая демонстрация</span>
       <h2 class="h-sec">Контроль автопарка в реальном времени</h2>
-      <p class="lead" style="margin-top:14px">Машина на маршруте, геозона, телеметрия в реальном времени — без единого звонка водителю.</p>
+      <p class="lead" style="margin-top:14px">Машина на маршруте, геозона, телеметрия в реальном времени, без единого звонка водителю.</p>
     </div>
     <div class="card demo-card rv">
       <div class="demo-top">
@@ -92,7 +98,7 @@
             <div class="tele"><div class="l">Скорость</div><div class="v" id="speed">64<small> км/ч</small></div></div>
             <div class="tele"><div class="l">Пробег</div><div class="v" id="dist">312<small> км</small></div></div>
           </div>
-          <div class="tele"><div class="l">Уровень топлива · ДУТ</div><div class="v" id="fuel">78<small>%</small></div><div class="fuel-bar"><i id="fuelbar" style="width:78%"></i></div></div>
+          <div class="tele"><div class="l">Уровень топлива · ДУТ</div><div class="v" id="fuel">78<small>%</small></div><div class="fuel-bar"><i id="fuelbar" style="transform:scaleX(.78)"></i></div></div>
           <div class="tele"><div class="l">Координаты GPS / ГЛОНАСС</div><div class="coords" id="coords">59.8221, 30.3915</div></div>
           <div class="tele" style="border-color:rgba(63,167,118,.4)"><div class="l">Статус режима труда</div><div class="v" style="font-size:16px;color:var(--green)">● В норме · 3 ч 12 мин</div></div>
         </div>
@@ -111,11 +117,11 @@
     <div class="soft-grid">
       <div>
         <div class="soft-feats">
-          <div class="feat rv"><span class="n">01</span><div><h4>Онлайн-мониторинг и геозоны</h4><p>Положение техники на карте, время визита на объект и контроль посещения геозон. История поездок с длительным хранением.</p></div></div>
-          <div class="feat rv"><span class="n">02</span><div><h4>Контроль расхода топлива</h4><p>Собственные алгоритмы обработки данных ДУТ, которых нет у конкурентов. Сливы, заправки и фактический расход — наглядно.</p></div></div>
-          <div class="feat rv"><span class="n">03</span><div><h4>Построение маршрутов</h4><p>Google и Progorod (оптимальный), OSRM (кратчайший). Назначение маршрута на технику и алерты при отклонении от него.</p></div></div>
-          <div class="feat rv"><span class="n">04</span><div><h4>Расшифровка тахографа</h4><p>Удалённое скачивание DDD-файлов и отчёты по режиму труда и отдыха водителей — без визита к каждой машине.</p></div></div>
-          <div class="feat rv"><span class="n">05</span><div><h4>Контроль платных трасс и спец-параметров</h4><p>Проезд по платным трассам, CAN-данные, давление шин, осевая нагрузка и идентификация водителя.</p></div></div>
+          <div class="feat rv"><div><h4>Онлайн-мониторинг и геозоны</h4><p>Положение техники на карте, время визита на объект и контроль посещения геозон. История поездок с длительным хранением.</p></div></div>
+          <div class="feat rv"><div><h4>Контроль расхода топлива</h4><p>Собственные алгоритмы обработки данных ДУТ, которых нет у конкурентов. Сливы, заправки и фактический расход видны наглядно.</p></div></div>
+          <div class="feat rv"><div><h4>Построение маршрутов</h4><p>Google и Progorod (оптимальный), OSRM (кратчайший). Назначение маршрута на технику и алерты при отклонении от него.</p></div></div>
+          <div class="feat rv"><div><h4>Расшифровка тахографа</h4><p>Удалённое скачивание DDD-файлов и отчёты по режиму труда и отдыха водителей, без визита к каждой машине.</p></div></div>
+          <div class="feat rv"><div><h4>Контроль платных трасс и спец-параметров</h4><p>Проезд по платным трассам, CAN-данные, давление шин, осевая нагрузка и идентификация водителя.</p></div></div>
         </div>
         <div class="platforms rv">
           <span class="plat"><svg viewBox="0 0 24 24" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Desktop</span>
@@ -153,7 +159,7 @@
     <div class="sec-head rv">
       <span class="eyebrow">Данные</span>
       <h2 class="h-sec">Что контролируем</h2>
-      <p class="lead" style="margin-top:14px">Любые параметры техники — от классического пробега и топлива до площади обработки полей и счётчиков ресурсов.</p>
+      <p class="lead" style="margin-top:14px">Любые параметры техники: от классического пробега и топлива до площади обработки полей и счётчиков ресурсов.</p>
     </div>
     <div class="ind-grid">
       <div class="ind card rv"><div class="ic"><svg viewBox="0 0 24 24" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h4>Пробег</h4><p>Фактический пробег по GPS/ГЛОНАСС с разбивкой по сменам и маршрутам.</p></div></div>

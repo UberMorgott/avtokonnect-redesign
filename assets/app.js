@@ -85,7 +85,7 @@
       if(speedEl)speedEl.innerHTML=spd+'<small> км/ч</small>';
       fuel-=0.004;if(fuel<24)fuel=78;
       if(fuelEl)fuelEl.innerHTML=fuel.toFixed(0)+'<small>%</small>';
-      if(fuelBar)fuelBar.style.width=fuel+'%';
+      if(fuelBar)fuelBar.style.transform='scaleX('+(fuel/100)+')';
       dist+=0.004;if(distEl)distEl.innerHTML=dist.toFixed(0)+'<small> км</small>';
       if(coordsEl)coordsEl.textContent=(baseLat+(pt.y-200)/9000).toFixed(4)+', '+(baseLon+(pt.x-300)/9000).toFixed(4);
       requestAnimationFrame(frame);

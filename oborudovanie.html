@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Каталог оборудования и прайс — АвтоГРАФ, ГЛОНАСС Софт, ЭРА-ГЛОНАСС — АвтоКоннект</title>
+<title>Каталог оборудования и прайс: АвтоГРАФ, ГЛОНАСС Софт, ЭРА-ГЛОНАСС. АвтоКоннект</title>
 <meta name="description" content="Каталог оборудования и прайс ГК «АвтоКоннект»: блоки мониторинга АвтоГРАФ-LX/SX/GX, датчики топлива TKLS и Эскорт, ГЛОНАСС Софт, ЭРА-ГЛОНАСС АСН, УОС НК 80, видеонаблюдение Мовирег. Цены, установка под ключ, гарантия 3 года.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +26,10 @@
 .price.req{font-size:15px;color:var(--muted)}
 @media(max-width:980px){.prod.promo{grid-column:span 2}}
 @media(max-width:560px){.prod.promo{grid-column:span 1}}
+/* explicit font pairing (display + body + mono) */
+body,p,.lead,.prod p{font-family:'Manrope',sans-serif}
+h1,h2,h3,h4,.h-sec{font-family:'Geologica',sans-serif}
+.mono,.price,.pcat,.eyebrow,.tab,.cat-note,.tag{font-family:'JetBrains Mono',monospace}
 </style>
 </head>
 <body>
@@ -85,7 +89,7 @@
     <div class="sec-head rv">
       <span class="eyebrow">Прайс-лист</span>
       <h2 class="h-sec">Сертифицированное оборудование и монтаж под ключ</h2>
-      <p class="lead" style="margin-top:14px">Блоки мониторинга, датчики уровня топлива, ЭРА-ГЛОНАСС АСН и системы безопасности. Цены ниже — добавляйте позиции в заявку, мы соберём точную конфигурацию под технику.</p>
+      <p class="lead" style="margin-top:14px">Блоки мониторинга, датчики уровня топлива, ЭРА-ГЛОНАСС АСН и системы безопасности. Цены ниже, добавляйте позиции в заявку, мы соберём точную конфигурацию под технику.</p>
     </div>
 
     <div class="tabs rv">
@@ -215,9 +219,9 @@
           <span class="pcat crim">Монтаж · настройка</span>
           <h4>Установка под ключ</h4>
           <div class="ilist">
-            <span><i>›</i>Установка контроллера — 2 500 ₽</span>
-            <span><i>›</i>Монтаж ДУТ — 3 000 ₽</span>
-            <span><i>›</i>Подключение оборотов — 2 000 ₽</span>
+            <span><i>›</i>Установка контроллера: 2 500 ₽</span>
+            <span><i>›</i>Монтаж ДУТ: 3 000 ₽</span>
+            <span><i>›</i>Подключение оборотов: 2 000 ₽</span>
             <span><i>›</i>Тарировка ДУТ</span>
           </div>
           <div class="pr"><span class="price req">по составу работ</span><button class="add" onclick="cart('Монтаж ГЛОНАСС Софт')" aria-label="В заявку"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div>
@@ -243,7 +247,7 @@
         <div class="card prod promo rv">
           <span class="pcat coral">Акция · официальный партнёр АО ГЛОНАСС</span>
           <h4>Бесплатный монтаж АСН + скидка 10% на АСН с USIM</h4>
-          <p>ООО «АвтоКоннект» — официальный партнёр АО ГЛОНАСС. Подключаем ЭРА-ГЛОНАСС полностью под ключ:</p>
+          <p>ООО «АвтоКоннект»: официальный партнёр АО ГЛОНАСС. Подключаем ЭРА-ГЛОНАСС полностью под ключ:</p>
           <div class="plist">
             <span><i>›</i>Установка сертифицированного АСН</span>
             <span><i>›</i>SIM-карта от АО ГЛОНАСС</span>
@@ -300,7 +304,7 @@
   <div class="wrap">
     <div class="card cta-inner rv">
       <h2>Соберём комплект под ваш автопарк</h2>
-      <p>Скажите тип и количество техники — рассчитаем точную конфигурацию оборудования и монтажа. Поставим систему на бесплатный тест перед покупкой.</p>
+      <p>Скажите тип и количество техники, и мы рассчитаем точную конфигурацию оборудования и монтажа. Поставим систему на бесплатный тест перед покупкой.</p>
       <div class="btns">
         <a href="kontakty.html" class="btn">Оставить заявку
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
